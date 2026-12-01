@@ -1,0 +1,105 @@
+{
+  "name": {
+    "translate": "palladium.power.kingofwakanda.black_panther_necklace"
+  },
+  "icon": "kingofwakanda:textures/icon/suit_icon.png",
+  "hidden": true,
+  "energy_bars": {
+    "damage": {
+      "color": "b603fc",
+      "max": 8,
+      "visibility": {
+        "type": "palladium:ability_enabled",
+        "ability": "suit"
+      }
+    }
+  },
+  "abilities": {
+    "suit": {
+      "type": "palladium:shrink_player_overlay",
+      "properties": {
+        "hidden_in_gui": true,
+        "animation_timer": {
+          "easing": "in_out_cubic",
+          "max": 12
+        },
+        "title": "Activate suit",
+        "icon": "kingofwakanda:textures/item/black_panther_necklace.png"
+      },
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "toggle"
+        }
+      }
+    },
+    "restrict_slots": {
+      "type": "palladium:restrict_slots",
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "slots": [
+        "head",
+        "legs",
+        "feet"
+      ],
+      "state": {
+        "enabling": {
+          "type": "palladium:ability_enabled",
+          "ability": "suit"
+        }
+      }
+    },
+    "name_change": {
+      "type": "palladium:name_change",
+      "name": {
+        "translate": "palladium.power.worldsfinest.moon_knight"
+      },
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "state": {
+        "unlocking": [
+          {
+            "type": "palladium:ability_enabled",
+            "ability": "suit"
+          }
+        ]
+      }
+    },
+    "fall_resistance": {
+      "type": "palladium:damage_immunity",
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "damage_types": "minecraft:fall",
+      "state": {
+        "enabling": {
+          "type": "palladium:ability_enabled",
+          "ability": "suit"
+        }
+      }
+    },
+    "armor": {
+      "type": "palladium:attribute_modifier",
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "modifiers": {
+        "attribute": "minecraft:armor",
+        "amount": 30,
+        "operation": "add_value"
+      },
+      "state": {
+        "enabling": {
+          "type": "palladium:ability_enabled",
+          "ability": "suit"
+        }
+      }
+    }
+  }
+}

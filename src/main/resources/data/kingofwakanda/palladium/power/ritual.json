@@ -1,0 +1,64 @@
+{
+  "name": {
+    "translate": "palladium.power.kingofwakanda.black_panther"
+  },
+  "icon": "kingofwakanda:textures/icon/suit_icon.png",
+  "hidden": true,
+  "abilities": {
+    "ritual": {
+      "type": "palladium:dummy",
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      }
+    },
+    "frozen": {
+      "type": "palladium:attribute_modifier",
+      "modifiers": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -1,
+          "operation": "add_multiplied_total"
+        },
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": -1,
+          "operation": "add_multiplied_total"
+        }
+      ],
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "state": {
+        "unlocking": [
+          {
+            "type": "palladium:ability_ticks",
+            "ability": "ritual",
+            "max": 100
+          }
+        ]
+      }
+    },
+    "complete": {
+      "type": "palladium:command",
+      "first_tick_commands": [
+        "palladium superpower remove kingofwakanda:ritual",
+        "palladium superpower set kingofwakanda:black_panther_power"
+      ],
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "state": {
+        "unlocking": [
+          {
+            "type": "palladium:ability_ticks",
+            "ability": "ritual",
+            "min": 101
+          }
+        ]
+      }
+    }
+  }
+}

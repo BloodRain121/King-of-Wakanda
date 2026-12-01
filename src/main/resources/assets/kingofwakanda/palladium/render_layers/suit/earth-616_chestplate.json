@@ -1,0 +1,26 @@
+{
+  "type": "palladium:compound",
+  "layers": [
+    {
+      "light_emission": 0,
+      "model_layer": "palladium:player#suit",
+      "shrink_player_parts": [
+        "jacket",
+        "left_sleeve",
+        "right_sleeve"
+      ],
+      "texture": "kingofwakanda:textures/models/suit/earth-616_chestplate.png"
+    },
+    {
+      "model_layer": "kingofwakanda:humanoid#cape",
+      "texture": "kingofwakanda:textures/models/suit/classic/classic_suit_cape.png",
+      "hidden_model_parts": [
+        "body.cape"
+      ]
+    },
+    {
+      "model_layer": "kingofwakanda:classic_suit_collar",
+      "texture": "kingofwakanda:textures/models/suit/classic/classic_suit_collar.png"
+    }
+  ]
+}

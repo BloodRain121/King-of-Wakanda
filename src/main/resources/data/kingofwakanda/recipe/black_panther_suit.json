@@ -1,0 +1,26 @@
+{
+  "type": "palladium:item_tailoring",
+  "ingredients": [
+    {
+      "ingredient": "palladium:vibranium_ingot",
+      "count": 4
+    },
+    {
+      "ingredient": "palladium:black_fabric",
+      "count": 16
+    }
+  ],
+  "results": {
+    "helmet": "kingofwakanda:black_panther_helmet",
+    "chestplate": "kingofwakanda:black_panther_chestplate",
+    "leggings": "kingofwakanda:black_panther_leggings",
+    "boots": "kingofwakanda:black_panther_boots"
+  },
+  "tool": "#c:tools/shear",
+  "tool_icon": "palladium:container/slot/shears",
+  "title": {
+    "translate": "recipe.kingofwakanda.black_panther_suit"
+  },
+  "category": "kingofwakanda:black_panther_suits",
+  "requires_unlocking": false
+}

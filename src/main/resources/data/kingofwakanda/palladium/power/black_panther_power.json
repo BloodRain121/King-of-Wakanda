@@ -1,0 +1,82 @@
+{
+  "name": {
+    "translate": "palladium.power.kingofwakanda.black_panther"
+  },
+  "icon": "kingofwakanda:textures/icon/suit_icon.png",
+  "abilities": {
+    "sprinting_speed": {
+      "type": "palladium:attribute_modifier",
+      "modifiers": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.07,
+          "operation": "add_value"
+        }
+      ],
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "state": {
+        "enabling": [
+          {
+            "type": "palladium:sprinting"
+          }
+        ]
+      }
+    },
+    "attributes": {
+      "type": "palladium:attribute_modifier",
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "modifiers": [
+        {
+          "attribute": "minecraft:max_health",
+          "amount": 10,
+          "operation": "add_value"
+        },
+        {
+          "attribute": "palladium:punch_damage",
+          "amount": 4,
+          "operation": "add_value"
+        },
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.2,
+          "operation": "add_value"
+        }
+      ]
+    },
+    "combo_attack": {
+      "type": "palladium:combo_attack",
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "required_attacks": 3,
+      "bonus_damage": 5
+    },
+    "healing": {
+      "type": "palladium:healing",
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "interval": 30,
+      "amount": 1
+    },
+    "multi_jump": {
+      "type": "palladium:multi_jump",
+      "properties": {
+        "hidden_in_gui": true,
+        "hidden_in_bar": true
+      },
+      "max_jumps": 1,
+      "jump_velocity": 0.8,
+      "forward_velocity": 0.2,
+      "sound": "minecraft:entity.breeze.jump"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "kingofwakanda:item/multiversal_variant/earth-616_helmet"
+    }
+  }

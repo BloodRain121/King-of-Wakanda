@@ -1,0 +1,9 @@
+{
+  "render_layers": {
+    "kingofwakanda:black_panther_necklace": {
+      "type": "palladium:ability_animation_timer_value",
+      "ability": "kingofwakanda:black_panther_necklace#suit",
+      "min": 0
+    }
+  }
+}

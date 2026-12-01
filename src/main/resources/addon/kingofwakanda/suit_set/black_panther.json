@@ -1,0 +1,40 @@
+{
+  "armor_material": {
+    "durability": 40,
+    "defense": {
+      "helmet": 3,
+      "chestplate": 8,
+      "leggings": 6,
+      "boots": 3,
+      "body": 15
+    },
+    "enchantment_value": 5,
+    "equip_sound": "minecraft:item.armor.equip_netherite",
+    "toughness": 5,
+    "knockback_resistance": 3,
+    "repair_items": "#kingofwakanda:repairs_black_panther_suit"
+  },
+  "multiversal_variant": {
+    "category": "kingofwakanda:black_panther_suit",
+    "default": "kingofwakanda:earth-199999"
+  },
+  "tab": {
+    "type": "add_after",
+    "tab": "minecraft:combat",
+    "target": "minecraft:netherite_boots"
+  },
+  "slots": {
+    "helmet": {
+      "item_name": "black_panther_helmet"
+    },
+    "chestplate": {
+      "item_name": "black_panther_chestplate"
+    },
+    "leggings": {
+      "item_name": "black_panther_leggings"
+    },
+    "boots": {
+      "item_name": "black_panther_boots"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "grid_size": 54,
+  "node_styles": {
+    "default": {
+      "frame": {
+        "unlocked": "kingofwakanda:ability_frame"
+      }
+    },
+    "root": {
+      "size": 34,
+      "icon_size": 24,
+      "overlay": false,
+      "show_icon": true
+    }
+  },
+  "connection_styles": {
+    "default": {
+      "color": {
+        "unlocked": "#b603fc"
+      }
+    }
+  },
+  "nodes": {
+    "black_panther": {
+      "pos": [0, 1],
+      "style": "root",
+      "title": {
+        "translate": "palladium.power.kingofwakanda.black_panther"
+      },
+      "icon": "kingofwakanda:textures/icon/suit_icon.png",
+      "description": {
+        "translate": "power_tree.worldsfinest.pym_suit.description"
+      }
+    },
+    "speed": {
+      "pos": [1, 0],
+      "title": {
+        "translate": "palladium.power.kingofwakanda.black_panther.sprinting_speed"
+      },
+      "icon": "minecraft:textures/mob_effect/speed.png"
+    },
+    "jump_strength": {
+      "pos": [2, 0],
+      "title": {
+        "translate": "palladium.power.kingofwakanda.black_panther.jump_strength"
+      },
+      "icon": "minecraft:textures/mob_effect/jump_boost.png"
+    },
+    "double_jump": {
+      "pos": [3, 0],
+      "title": {
+        "translate": "palladium.power.kingofwakanda.black_panther.double_jump"
+      }
+    },
+    "punch": {
+      "pos": [1, 1],
+      "title": {
+        "translate": "palladium.power.kingofwakanda.black_panther.punch"
+      }
+    },
+    "combo": {
+      "pos": [2, 1],
+      "title": {
+        "translate": "palladium.power.kingofwakanda.black_panther.combo"
+      }
+    },
+    "health": {
+      "pos": [1, 2],
+      "title": {
+        "translate": "palladium.power.kingofwakanda.black_panther.health"
+      },
+      "icon": "minecraft:textures/mob_effect/instant_health.png"
+    },
+    "heal": {
+      "pos": [2, 2],
+      "title": {
+        "translate": "palladium.power.kingofwakanda.black_panther.healing"
+      },
+      "icon": "minecraft:textures/mob_effect/health_boost.png"
+    }
+  },
+  "connections": [
+    {
+      "from": "black_panther",
+      "to": "speed"
+    },
+    {
+      "from": "black_panther",
+      "to": "punch"
+    },
+    {
+      "from": "black_panther",
+      "to": "health"
+    },
+    {
+      "from": "speed",
+      "to": "jump_strength"
+    },
+    {
+      "from": "jump_strength",
+      "to": "double_jump"
+    },
+    {
+      "from": "punch",
+      "to": "combo"
+    },
+    {
+      "from": "health",
+      "to": "heal"
+    }
+  ],
+  "regions": [
+    {
+      "pos": [1, -0.037],
+      "size": [3, 0.9074],
+      "label": {
+        "translate": "power_tree.kingofwakanda.black_panther.movement"
+      },
+      "label_offset": [6, 5],
+      "color": "#60000000"
+    },
+    {
+      "pos": [1, 0.963],
+      "size": [2, 0.9074],
+      "label": {
+        "translate": "power_tree.kingofwakanda.black_panther.combat"
+      },
+      "label_offset": [6, 5],
+      "color": "#60000000"
+    },
+    {
+      "pos": [1, 1.963],
+      "size": [2, 0.9074],
+      "label": {
+        "translate": "power_tree.kingofwakanda.black_panther.physical"
+      },
+      "label_offset": [6, 5],
+      "color": "#60000000"
+    }
+  ]
+}

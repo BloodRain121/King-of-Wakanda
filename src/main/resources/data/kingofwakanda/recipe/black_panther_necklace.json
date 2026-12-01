@@ -1,0 +1,29 @@
+{
+    "type": "palladium:item_tailoring",
+    "results": {
+        "chest": "kingofwakanda:black_panther_necklace"
+    },
+    "ingredients": [
+        {
+            "ingredient": {
+                "item": "palladium:vibranium_ingot"
+            },
+            "count": 5
+        },
+        {
+            "ingredient": {
+                "item": "palladium:vibranium_circuit"
+            },
+            "count": 1
+        }
+    ],
+    "tool": {
+        "item": "minecraft:diamond_pickaxe"
+    },
+    "tool_icon": "kingofwakanda:item/empty_tool_slot_diamond_pickaxe",
+    "title": {
+        "translate": "recipe.kingofwakanda.necklace"
+    },
+    "category": "kingofwakanda:kingofwakanda",
+    "requires_unlocking": false
+}

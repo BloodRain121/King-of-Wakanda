@@ -1,0 +1,18 @@
+{
+  "addonpack": {
+    "description": "King of Wakanda",
+    "min_format": [2, 0],
+    "max_format": [2, 0]
+  },
+  "features": {
+    "enabled": [
+      "palladium:mechanic/tailoring",
+      "palladium:mechanic/multiversal_variants",
+      "palladium:material/circuits",
+      "palladium:material/vibranium",
+      "palladium:worldgen/meteorite_biome",
+      "palladium:worldgen/ruined_multiverse_portals",
+      "palladium:block/heart_shaped_herb"
+    ]
+  }
+}

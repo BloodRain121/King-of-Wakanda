@@ -1,0 +1,16 @@
+{
+  "type": "palladium:compound",
+  "layers": [
+    {
+      "model_layer": "kingofwakanda:humanoid#cape",
+      "texture": "kingofwakanda:textures/models/suit/classic/classic_suit_cape.png",
+      "hidden_model_parts": [
+        "body.cape"
+      ]
+    },
+    {
+      "model_layer": "kingofwakanda:classic_suit_collar",
+      "texture": "kingofwakanda:textures/models/suit/classic/classic_suit_collar.png"
+    }
+  ]
+}

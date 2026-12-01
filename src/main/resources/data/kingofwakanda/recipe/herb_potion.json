@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "show_notification": true,
+    "ingredients": [
+        "minecraft:bowl",
+        "palladium:heart_shaped_herb"
+    ],
+    "result": "kingofwakanda:herb_potion"
+}

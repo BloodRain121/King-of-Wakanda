@@ -1,0 +1,10 @@
+{
+  "type": "palladium:power/default",
+  "background": {
+    "type": "palladium:random_tiles",
+    "base": {
+      "random_rotation": true,
+      "texture": "palladium:textures/block/meteorite_vibranium_ore.png"
+    }
+  }
+}

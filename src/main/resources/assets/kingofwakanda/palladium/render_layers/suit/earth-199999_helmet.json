@@ -1,0 +1,7 @@
+{
+  "type": "palladium:render_layer",
+  "light_emission": 0,
+  "model_layer": "palladium:player#suit",
+  "shrink_player_parts": "hat",
+  "texture": "kingofwakanda:textures/models/suit/earth-199999_helmet.png"
+}

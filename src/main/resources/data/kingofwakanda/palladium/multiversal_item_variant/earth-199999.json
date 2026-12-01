@@ -1,0 +1,29 @@
+{
+  "categories": {
+    "kingofwakanda:black_panther_suit_boots": {
+      "item_model": "kingofwakanda:earth-199999_boots",
+      "render_layers": {
+        "feet": "kingofwakanda:suit/earth-199999_boots"
+      }
+    },
+    "kingofwakanda:black_panther_suit_chestplate": {
+      "item_model": "kingofwakanda:earth-199999_chestplate",
+      "render_layers": {
+        "chest": "kingofwakanda:suit/earth-199999_chestplate"
+      }
+    },
+    "kingofwakanda:black_panther_suit_helmet": {
+      "item_model": "kingofwakanda:earth-199999_helmet",
+      "render_layers": {
+        "head": "kingofwakanda:suit/earth-199999_helmet"
+      }
+    },
+    "kingofwakanda:black_panther_suit_leggings": {
+      "item_model": "kingofwakanda:earth-199999_leggings",
+      "render_layers": {
+        "legs": "kingofwakanda:suit/earth-199999_leggings"
+      }
+    }
+  },
+  "universe": "c:earth-199999"
+}
