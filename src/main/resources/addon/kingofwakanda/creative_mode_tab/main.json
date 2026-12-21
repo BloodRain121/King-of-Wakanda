@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "itemGroup.kingofwakanda.mod_group"
+  },
+  "icon": "palladium:heart_shaped_herb",
+  "items": [
+    "palladium:heart_shaped_herb",
+    "kingofwakanda:herb_potion",
+    "kingofwakanda:vibranium_sword",
+    "kingofwakanda:vibranium_spear",
+    "kingofwakanda:vibranium_shield",
+    "kingofwakanda:black_panther_necklace",
+    {
+      "variant_group": [
+        "kingofwakanda:black_panther_helmet",
+        "kingofwakanda:black_panther_chestplate",
+        "kingofwakanda:black_panther_leggings",
+        "kingofwakanda:black_panther_boots"
+      ]
+    }
+  ]
+}

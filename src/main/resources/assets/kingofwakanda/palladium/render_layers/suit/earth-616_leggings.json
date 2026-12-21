@@ -1,10 +1,10 @@
 {
   "type": "palladium:render_layer",
   "light_emission": 0,
-  "model_layer": "palladium:player#suit",
+  "model_layer": "palladium:player#tight_suit_leggings",
   "shrink_player_parts": [
     "left_pants_leg",
     "right_pants_leg"
   ],
-  "texture": "kingofwakanda:textures/models/suit/earth-616_leggings.png"
+  "texture": "kingofwakanda:textures/models/suit/earth-616_layer_2.png"
 }

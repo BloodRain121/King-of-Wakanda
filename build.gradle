@@ -90,10 +90,10 @@ configurations {
 
 dependencies {
     // Palladium
-    implementation "maven.modrinth:lt2zd42r:ECslLgLw"
+    implementation "maven.modrinth:lt2zd42r:${palladium_version}"
 
     //World's Finest
-    implementation "maven.modrinth:ukOkUBYJ:XKVN5CFQ"
+    implementation "maven.modrinth:ukOkUBYJ:${worlds_finest_version}"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
@@ -105,6 +105,8 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_name               : mod_name,
             mod_license            : mod_license,
             mod_version            : mod_version,
+            palladium_version      : palladium_version,
+            worlds_finest_version  : worlds_finest_version
     ]
     inputs.properties replaceProperties
     expand replaceProperties

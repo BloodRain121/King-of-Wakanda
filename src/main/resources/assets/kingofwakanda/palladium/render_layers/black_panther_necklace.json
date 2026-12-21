@@ -1,24 +1,43 @@
 {
     "type": "palladium:compound",
     "layers": [
-        {
-            "model_layer": "palladium:player#suit",
-            "texture": {
-              "base": "kingofwakanda:textures/models/black_panther_suit.png",
-                "transformers": [
-                    {
-                      "type": "palladium:alpha_mask",
-                      "mask": "kingofwakanda:textures/models/alpha_masks/transformation_#TIMER.png"
-                    }
-                ],
-                "variables": {
-                    "TIMER": {
-                        "type": "palladium:ability_animation_timer_value",
-                        "ability": "kingofwakanda:black_panther_necklace#suit"
-                    }
-                }
+      {
+        "model_layer": "palladium:player#tight_suit",
+        "texture": {
+          "base": "kingofwakanda:textures/models/black_panther_suit.png",
+          "transformers": [
+            {
+              "type": "palladium:alpha_mask",
+              "mask": "kingofwakanda:textures/models/alpha_masks/suit/transformation_#TIMER.png"
             }
+          ],
+          "variables": {
+            "TIMER": {
+              "type": "palladium:ability_animation_timer_value",
+              "ability": "kingofwakanda:black_panther_necklace#suit"
+            }
+          }
+        }
+      },
+      {
+        "model_layer": "palladium:player#suit",
+        "texture": {
+          "base": "kingofwakanda:textures/models/glow.png",
+          "transformers": [
+            {
+              "type": "palladium:alpha_mask",
+              "mask": "kingofwakanda:textures/models/alpha_masks/glow/transformation_#TIMER.png"
+            }
+          ],
+          "variables": {
+            "TIMER": {
+              "type": "palladium:ability_animation_timer_value",
+              "ability": "kingofwakanda:black_panther_necklace#suit"
+            }
+          }
         },
+        "light_emission": 15
+      },
         {
           "model_layer": "palladium:player#suit",
           "texture": "kingofwakanda:textures/models/necklace.png"

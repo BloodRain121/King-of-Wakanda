@@ -1,0 +1,28 @@
+{
+  "name": "chestplate",
+  "icon": "kingofwakanda:textures/item/multiversal_variant/earth-199999_chestplate.png",
+  "hidden": true,
+  "abilities": {
+    "claws": {
+      "type": "palladium:attribute_modifier",
+      "properties": {
+        "hidden_in_gui": true,
+        "title": {
+          "translate": "palladium.power.kingofwakanda.black_panther_chestplate.claws"
+        },
+        "icon": "kingofwakanda:textures/icon/claws.png"
+      },
+      "modifiers": {
+        "attribute": "palladium:punch_damage",
+        "amount": 3.5,
+        "operation": "add_value"
+      },
+      "state": {
+        "enabling": {
+          "type": "palladium:key_bind",
+          "behaviour": "toggle"
+        }
+      }
+    }
+  }
+}

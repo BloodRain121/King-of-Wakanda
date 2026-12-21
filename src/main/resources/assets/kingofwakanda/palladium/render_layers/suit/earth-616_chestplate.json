@@ -3,24 +3,34 @@
   "layers": [
     {
       "light_emission": 0,
-      "model_layer": "palladium:player#suit",
+      "model_layer": {
+        "wide": "palladium:player#tight_suit_chestplate",
+        "slim": "palladium:player_slim#tight_suit_chestplate"
+      },
       "shrink_player_parts": [
         "jacket",
         "left_sleeve",
         "right_sleeve"
       ],
-      "texture": "kingofwakanda:textures/models/suit/earth-616_chestplate.png"
+      "texture": {
+        "wide": "kingofwakanda:textures/models/suit/earth-616_layer_1.png",
+        "slim": "kingofwakanda:textures/models/suit/earth-616_layer_1_slim.png"
+      }
     },
     {
-      "model_layer": "kingofwakanda:humanoid#cape",
-      "texture": "kingofwakanda:textures/models/suit/classic/classic_suit_cape.png",
-      "hidden_model_parts": [
-        "body.cape"
-      ]
-    },
-    {
-      "model_layer": "kingofwakanda:classic_suit_collar",
-      "texture": "kingofwakanda:textures/models/suit/classic/classic_suit_collar.png"
+      "light_emission": 0,
+      "model_layer": {
+        "wide": "palladium:player#suit",
+        "slim": "palladium:player_slim#suit"
+      },
+      "texture": {
+        "wide": "kingofwakanda:textures/models/claws.png",
+        "slim": "kingofwakanda:textures/models/claws_slim.png"
+      },
+      "conditions": {
+        "type": "palladium:ability_enabled",
+        "ability": "kingofwakanda:black_panther_chestplate#claws"
+      }
     }
   ]
 }

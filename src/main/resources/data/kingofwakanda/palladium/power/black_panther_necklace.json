@@ -54,7 +54,7 @@
     "name_change": {
       "type": "palladium:name_change",
       "name": {
-        "translate": "palladium.power.worldsfinest.moon_knight"
+        "translate": "palladium.power.kingofwakanda.black_panther"
       },
       "properties": {
         "hidden_in_gui": true,

@@ -75,8 +75,7 @@
       },
       "max_jumps": 1,
       "jump_velocity": 0.8,
-      "forward_velocity": 0.2,
-      "sound": "minecraft:entity.breeze.jump"
+      "forward_velocity": 0.2
     }
   }
 }

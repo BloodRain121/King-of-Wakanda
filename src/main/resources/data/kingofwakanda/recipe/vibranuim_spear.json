@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": true,
+  "pattern": [
+    " ca",
+    " b ",
+    "b  "
+  ],
+  "key": {
+    "a": [
+      "palladium:vibranium_ingot"
+    ],
+    "b": [
+      "minecraft:stick"
+    ],
+    "c": [
+      "minecraft:feather"
+    ]
+  },
+  "result": "kingofwakanda:vibranium_spear"
+}
