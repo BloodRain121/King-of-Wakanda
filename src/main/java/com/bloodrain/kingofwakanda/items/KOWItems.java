@@ -2,6 +2,7 @@ package com.bloodrain.kingofwakanda.items;
 
 import com.bloodrain.kingofwakanda.KingOfWakanda;
 import com.bloodrain.kingofwakanda.items.custom.HerbPotionItem;
+import com.bloodrain.kingofwakanda.items.custom.VibraniumSwordItem;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
@@ -41,9 +42,24 @@ public class KOWItems {
 
     public static final DeferredItem<Item> HERB_POTION = register("herb_potion", HerbPotionItem::new, () -> new Item.Properties().food(new FoodProperties.Builder().alwaysEdible().build(), Consumable.builder().hasConsumeParticles(false).sound(SoundEvents.GENERIC_DRINK).build()).stacksTo(1).rarity(Rarity.EPIC));
     public static final DeferredItem<Item> NECKLACE = register("black_panther_necklace", Item::new, () -> new Item.Properties().stacksTo(1).rarity(Rarity.EPIC).component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.CHEST).setEquipSound(SoundEvents.ARMOR_EQUIP_ELYTRA).setDamageOnHurt(false).build()).component(PalladiumDataComponents.Items.POWERS.get(), new ItemPowers(Map.of(PlayerSlot.get(EquipmentSlot.CHEST), PalladiumHolderSet.of(PalladiumRegistryKeys.POWER, BLACK_PANTHER_NECKLACE_POWER)))));
-    public static final DeferredItem<Item> VIBRANIUM_SWORD = register("vibranium_sword", Item::new, () -> new Item.Properties().sword(ToolMaterial.DIAMOND, 3.0F, -1.8F).stacksTo(1));
+    public static final DeferredItem<Item> VIBRANIUM_SWORD = register("vibranium_sword", VibraniumSwordItem::new, () -> new Item.Properties()
+            .sword(ToolMaterial.DIAMOND, 3.0F, -1.8F)
+            .repairable(PalladiumItemTags.VIBRANIUM_INGOTS)
+            .delayedComponent(
+                    DataComponents.BLOCKS_ATTACKS,
+                    context -> new BlocksAttacks(
+                    0.25F,
+                    1.0F,
+                    List.of(new BlocksAttacks.DamageReduction(90.0F, Optional.empty(), 0.0F, 1.0F)),
+                    new BlocksAttacks.ItemDamageFunction(3.0F, 1.0F, 1.0F),
+                    Optional.of(context.getOrThrow(DamageTypeTags.BYPASSES_SHIELD)),
+                    Optional.of(SoundEvents.SHIELD_BLOCK),
+                    Optional.of(SoundEvents.SHIELD_BREAK)
+                )
+            )
+            .component(DataComponents.BREAK_SOUND, SoundEvents.SHIELD_BREAK)
+            .stacksTo(1));
     public static final DeferredItem<Item> VIBRANIUM_SPEAR = register("vibranium_spear", Item::new, () -> new Item.Properties().spear(ToolMaterial.DIAMOND, 0.8F, 1.075F, 0.5F, 3.0F, 12.0F, 6.5F, 7.0F, 12.0F, 4.6F).stacksTo(1));
-    public static final DeferredItem<Item> VIBRANIUM_SHIELD = register("vibranium_shield", Item::new, () -> new Item.Properties().durability(336).repairable(PalladiumItemTags.VIBRANIUM_NUGGETS).equippableUnswappable(EquipmentSlot.OFFHAND).delayedComponent(DataComponents.BLOCKS_ATTACKS, (context) -> new BlocksAttacks(0.25F, 1.0F, List.of(new BlocksAttacks.DamageReduction(90.0F, Optional.empty(), 0.0F, 1.0F)), new BlocksAttacks.ItemDamageFunction(3.0F, 1.0F, 1.0F), Optional.of(context.getOrThrow(DamageTypeTags.BYPASSES_SHIELD)), Optional.of(SoundEvents.SHIELD_BLOCK), Optional.of(SoundEvents.SHIELD_BREAK))).component(DataComponents.BREAK_SOUND, SoundEvents.SHIELD_BLOCK));
 
     private static <T extends Item> DeferredItem<T> register(String id, Function<Item.Properties, T> factory, Supplier<Item.Properties> properties) {
         return ITEMS.register(id, s -> factory.apply(properties.get().setId(ResourceKey.create(Registries.ITEM, s))));
@@ -52,9 +68,6 @@ public class KOWItems {
     public static void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
             event.insertAfter(new ItemStack(Items.RABBIT_STEW), new ItemStack(HERB_POTION.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
-        }
-        if (event.getTabKey() == CreativeModeTabs.COMBAT) {
-            event.insertAfter(new ItemStack(Items.TURTLE_HELMET), new ItemStack(NECKLACE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
     }
 }

@@ -38,13 +38,25 @@
         },
         "light_emission": 15
       },
-        {
-          "model_layer": "palladium:player#suit",
-          "texture": "kingofwakanda:textures/models/necklace.png"
+      {
+        "light_emission": 0,
+        "model_layer": "palladium:player#tight_suit_chestplate",
+        "texture": "kingofwakanda:textures/models/claws_nanosuit.png",
+        "conditions": {
+          "type": "palladium:ability_enabled",
+          "ability": "kingofwakanda:black_panther_necklace#claws"
         }
+      },
+      {
+        "model_layer": "palladium:player#suit",
+        "texture": "kingofwakanda:textures/models/necklace.png",
+        "conditions": {
+          "type": "palladium:not",
+          "conditions": {
+              "type": "palladium:ability_enabled",
+              "ability": "kingofwakanda:black_panther_necklace#suit"
+          }
+        }
+      }
     ]
-  }
-  
-  
-  
-  
+}

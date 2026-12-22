@@ -30,7 +30,7 @@
         },
         "minecraft:lore": [
           {
-            "text": "Claws",
+            "translate": "item.kingofwakanda.black_panther_chestplate.lore",
             "italic": false,
             "color": "white"
           }
@@ -48,7 +48,7 @@
         },
         "minecraft:lore": [
           {
-            "text": "Silent footsteps, fall damage resistance",
+            "translate": "item.kingofwakanda.black_panther_boots.lore",
             "italic": false,
             "color": "white"
           }
